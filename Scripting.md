@@ -20,7 +20,7 @@ class TestGroovyCommand extends Command {
             sender.sendMessage("Hello from test groovy command")
             return true
         } catch (Exception e){
-            sender.sendMessage("An exception was catched " + e.getMessage())
+            e.printStackTrace()
         }
         return false
     }
