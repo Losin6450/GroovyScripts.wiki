@@ -31,3 +31,12 @@ Registration of your command
 ```groovy
 GroovyScripts.getCommandManager().registerCommand(new TestGroovyCommand())
 ```
+
+# Events
+
+To listen to events is pretty simple just do
+```groovy
+import org.bukkit.event.player.AsyncPlayerChatEvent
+
+GroovyScripts.getEventManager().addListener(AsyncPlayerChatEvent.class, {event -> println event.getPlayer().getName() + " wrote " + event.getMessage()})
+```
