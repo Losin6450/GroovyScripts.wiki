@@ -3,6 +3,8 @@
 In your file you can type GroovyScripts to access the GroovyScripts instance
 
 # Commands
+
+Command Class
 ```groovy
 import me.losin6450.plugin.groovyscripts.Command
 import org.bukkit.command.CommandSender
@@ -23,4 +25,9 @@ class TestGroovyCommand extends Command {
         return false
     }
 }
+```
+
+Registration of your command
+```groovy
+GroovyScripts.getCommandManager().registerCommand(new TestGroovyCommand())
 ```
