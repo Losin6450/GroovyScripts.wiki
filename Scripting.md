@@ -46,5 +46,7 @@ The ShutdownManager can be used to execute code for when a script gets reloaded 
 
 Example:
 ```groovy
-GroovyScripts.getShutdownManager().add({notimportant -> println "This script is stopping"})
+GroovyScripts.getShutdownManager().add({not_important -> 
+    println "The script " + CURRENTSCRIPT.getName() + " is stopping"
+})
 ```
