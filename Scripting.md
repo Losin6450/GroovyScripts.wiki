@@ -40,3 +40,11 @@ import org.bukkit.event.player.AsyncPlayerChatEvent
 
 GroovyScripts.getEventManager().addListener(AsyncPlayerChatEvent.class, {event -> println event.getPlayer().getName() + " wrote " + event.getMessage()})
 ```
+
+# ShutdownManager
+The ShutdownManager can be used to execute code for when a script gets reloaded or when the server stops.
+
+Example:
+```groovy
+GroovyScripts.getShutdownManager().add({notimportant -> println "This script is stopping"})
+```
